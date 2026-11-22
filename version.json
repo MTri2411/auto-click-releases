@@ -1,6 +1,6 @@
 {
-  "versionCode": 116,
-  "versionName": "9.0",
+  "versionCode": 117,
+  "versionName": "9.1",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 9.0: thẻ đơn giữ tổng điểm, điểm bắt đầu và điểm kết thúc."
+  "notes": "Bản 9.1: bật Đơn về nhà trong Ngoại lệ để ưu tiên đơn giao về Quận 12 cũ."
 }
