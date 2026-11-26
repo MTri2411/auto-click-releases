@@ -1,6 +1,6 @@
 {
-  "versionCode": 117,
-  "versionName": "9.1",
+  "versionCode": 118,
+  "versionName": "9.2",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 9.1: bật Đơn về nhà trong Ngoại lệ để ưu tiên đơn giao về Quận 12 cũ."
+  "notes": "Bản 9.2: đổi điều kiện nhận đơn có hiệu lực ngay, bot không còn lọc theo mốc cũ."
 }
