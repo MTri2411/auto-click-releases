@@ -1,6 +1,6 @@
 {
-  "versionCode": 118,
-  "versionName": "9.2",
+  "versionCode": 119,
+  "versionName": "9.3",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 9.2: đổi điều kiện nhận đơn có hiệu lực ngay, bot không còn lọc theo mốc cũ."
+  "notes": "Bản 9.3: đọc và nhận nhanh hơn — một lần đi cây khi tải xong, lướt chốt trang kế sớm, bấm Nhận đơn ngay khi ngón nhấc."
 }
