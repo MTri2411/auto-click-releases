@@ -1,6 +1,6 @@
 {
-  "versionCode": 122,
-  "versionName": "9.6",
+  "versionCode": 123,
+  "versionName": "9.7",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 9.6: popup Lấy đơn hiện thì bấm Nhận đơn ngay, không chờ hết giờ rồi bỏ cuộc."
+  "notes": "Bản 9.7: thẻ đã lướt qua không bị đọc lại, các thẻ sau không chậm dần."
 }
