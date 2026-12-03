@@ -1,6 +1,6 @@
 {
-  "versionCode": 120,
-  "versionName": "9.4",
+  "versionCode": 121,
+  "versionName": "9.5",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 9.4: bật Chùm đơn thì lướt phải sang trái tới chùm ở cuối rồi mới lùi lại nhận."
+  "notes": "Bản 9.5: bỏ lướt hết list rồi lùi. Đọc thẻ bên phải sớm hơn và bấm Nhận đơn ngay bằng nút vừa đọc."
 }
