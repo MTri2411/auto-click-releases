@@ -1,6 +1,6 @@
 {
-  "versionCode": 123,
-  "versionName": "9.7",
+  "versionCode": 124,
+  "versionName": "9.8",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 9.7: thẻ đã lướt qua không bị đọc lại, các thẻ sau không chậm dần."
+  "notes": "Bản 9.8: đơn Free Pick push đã hiện thì nhận ngay, không gõ Load xóa thẻ."
 }
