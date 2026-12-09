@@ -1,6 +1,6 @@
 {
-  "versionCode": 128,
-  "versionName": "10.2",
+  "versionCode": 126,
+  "versionName": "10.0",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 10.2: chế độ Frida tôn trọng cách nhận — 'Đủ là nhận' chọn đơn đầu danh sách (vuốt ít nhất), 'Tốt nhất' chọn theo điểm; vẫn ưu tiên đơn về nhà."
+  "notes": "Bản 10.0: từ đơn thứ tư vẫn lướt nhanh như mấy đơn đầu. Không đọc cây khi ngón tay còn đang vuốt."
 }
