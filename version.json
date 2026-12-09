@@ -1,6 +1,6 @@
 {
-  "versionCode": 126,
-  "versionName": "10.0",
+  "versionCode": 127,
+  "versionName": "10.1",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 10.0: từ đơn thứ tư vẫn lướt nhanh như mấy đơn đầu. Không đọc cây khi ngón tay còn đang vuốt."
+  "notes": "Bản 10.1: chế độ Frida cho máy root — đọc danh sách đơn từ JSON, chốt đơn tốt nhất ngay khi server trả về, vuốt thẳng tới thẻ. Máy không root vẫn chạy chế độ cũ."
 }
