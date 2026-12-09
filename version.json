@@ -1,6 +1,6 @@
 {
-  "versionCode": 125,
-  "versionName": "9.9",
+  "versionCode": 126,
+  "versionName": "10.0",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 9.9: chỉ kêu chuông khi đọc được câu nhận đơn thành công. Popup xác nhận còn mở thì bấm tiếp, không dừng."
+  "notes": "Bản 10.0: từ đơn thứ tư vẫn lướt nhanh như mấy đơn đầu. Không đọc cây khi ngón tay còn đang vuốt."
 }
