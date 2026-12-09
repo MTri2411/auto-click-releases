@@ -1,6 +1,6 @@
 {
-  "versionCode": 124,
-  "versionName": "9.8",
+  "versionCode": 125,
+  "versionName": "9.9",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 9.8: đơn Free Pick push đã hiện thì nhận ngay, không gõ Load xóa thẻ."
+  "notes": "Bản 9.9: chỉ kêu chuông khi đọc được câu nhận đơn thành công. Popup xác nhận còn mở thì bấm tiếp, không dừng."
 }
