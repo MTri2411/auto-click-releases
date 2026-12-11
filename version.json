@@ -1,6 +1,6 @@
 {
-  "versionCode": 126,
-  "versionName": "10.0",
+  "versionCode": 127,
+  "versionName": "10.1",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 10.0: từ đơn thứ tư vẫn lướt nhanh như mấy đơn đầu. Không đọc cây khi ngón tay còn đang vuốt."
+  "notes": "Bản 10.1: sửa không nhận được đơn ở popup xác nhận — nhận diện nút Hủy (hộp Điểm đến), không gõ mù trước khi nút Nhận đơn vẽ, bấm lại sau hết debounce 500ms của nút."
 }
