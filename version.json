@@ -1,6 +1,6 @@
 {
-  "versionCode": 130,
-  "versionName": "10.4",
+  "versionCode": 131,
+  "versionName": "10.5",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 10.4: nút làm gọn trên bảng nổi, xóa đơn đã bỏ qua và kéo nhịp tải về 0,5 giây."
+  "notes": "Bản 10.5: tiêu đề và nút ở tab lịch sử, log đứng yên, chỉ danh sách bên dưới cuộn."
 }
