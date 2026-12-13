@@ -1,6 +1,6 @@
 {
-  "versionCode": 129,
-  "versionName": "10.3",
+  "versionCode": 130,
+  "versionName": "10.4",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 10.3: popup nhận đơn đã mở thì bấm nút trên hộp, không đứng chờ."
+  "notes": "Bản 10.4: nút làm gọn trên bảng nổi, xóa đơn đã bỏ qua và kéo nhịp tải về 0,5 giây."
 }
