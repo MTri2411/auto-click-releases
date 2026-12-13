@@ -1,6 +1,6 @@
 {
-  "versionCode": 128,
-  "versionName": "10.2",
+  "versionCode": 129,
+  "versionName": "10.3",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 10.2: nút Nhận đơn trên thẻ nằm cao hơn điểm đã lưu (địa chỉ ngắn) vẫn được bấm, không đứng chờ."
+  "notes": "Bản 10.3: popup nhận đơn đã mở thì bấm nút trên hộp, không đứng chờ."
 }
