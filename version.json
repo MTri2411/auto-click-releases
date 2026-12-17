@@ -1,6 +1,6 @@
 {
-  "versionCode": 131,
-  "versionName": "10.5",
+  "versionCode": 132,
+  "versionName": "10.6",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-releases/main/vin-click.apk",
-  "notes": "Bản 10.5: tiêu đề và nút ở tab lịch sử, log đứng yên, chỉ danh sách bên dưới cuộn."
+  "notes": "Bản 10.6: sửa lỗi đơn khớp lọc nhưng không pick (cú chạm rơi sát mép nút, không gõ lại khi popup không mở, thất bại âm thầm không log), thêm mục Đơn lỡ ghi chi tiết đơn không nhận được."
 }
